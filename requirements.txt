@@ -1,0 +1,15 @@
+flask
+flask-cors
+gunicorn
+langchain
+langchain-huggingface
+langchain-community
+sentence-transformers
+faiss-cpu
+PyPDF2
+python-docx
+docx2txt
+mammoth
+mistralai
+boto3        # optional - if you prefer S3 for backup
+azure-storage-blob  # optional - if you prefer Azure Blob backup

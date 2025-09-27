@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+dataset/
+database_vector_store/
+*.zip
